@@ -1,5 +1,3 @@
-# Get Messages Node
-
 Is a node with no inputs and one output allowing you to receive notifications of incoming messages.
 It triggers whenever a message was received on Discord.
 
