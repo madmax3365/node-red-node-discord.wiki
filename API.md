@@ -14,8 +14,10 @@ API definitions for various objects used in the module.
  raw?: string;
 }
 ```
-[DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)
-[DiscordBaseChannel](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordbasechannel)
+[DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)  
+[DiscordBaseChannel](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordbasechannel)  
+[MessageType](https://discord.js.org/#/docs/main/stable/typedef/MessageType)  
+[DiscordAttachment]()
 
 
 ## DiscordReaction
@@ -91,3 +93,14 @@ API definitions for various objects used in the module.
 }
 ```
 
+
+## DiscordAttachment
+```typescript
+{
+ id: string;
+ name: string | null;
+ size: number;
+ url: string;
+ proxyUrl: string;
+}
+```
