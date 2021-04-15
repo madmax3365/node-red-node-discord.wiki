@@ -5,3 +5,7 @@
 [send-messages node]()
 
 [get-messages node](https://github.com/madmax3365/node-red-node-discord/wiki/Get-Messages)
+
+[API]()
+
+[Examples]()
