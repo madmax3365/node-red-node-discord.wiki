@@ -16,8 +16,8 @@ API definitions for various objects used in the module.
 ```
 [DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)  
 [DiscordBaseChannel](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordbasechannel)  
-[MessageType](https://discord.js.org/#/docs/main/stable/typedef/MessageType)  
-[DiscordAttachment]()
+[MessageType (External link)](https://discord.js.org/#/docs/main/stable/typedef/MessageType)  
+[DiscordAttachment](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordattachment)
 
 
 ## DiscordReaction
