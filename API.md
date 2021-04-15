@@ -35,3 +35,47 @@ API definitions for various objects used in the module.
  stringRepresentation: string;
 }
 ```
+
+## DiscordUser
+```typescript
+{
+ id: string;
+ username: string | null;
+ avatar: string | null;
+ defaultAvatarURL: string | null;
+ type: UserType;
+ createdAt: string;
+ locale: string | null;
+}
+```
+
+## RichEmbedArgs
+```typescript
+{
+  title?: string;
+  description?: string;
+  url?: string;
+  type: EmbedType;
+  color?: ColorResolvable;
+  timestamp?: number;
+  footer?: {
+    icon?: string;
+    text: string;
+  };
+  provider?: {
+    name: string;
+    url: string;
+  };
+  thumbnail?: string;
+  author?: {
+    name: string;
+    url?: string;
+    iconUrl?: string;
+  };
+
+  attachments?: NodeFlowAttachment[];
+  field?: RichEmbedField;
+  fields?: RichEmbedField[];
+}
+```
+
