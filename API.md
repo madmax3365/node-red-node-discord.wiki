@@ -30,6 +30,10 @@ API definitions for various objects used in the module.
  event: 'add' | 'remove';
 }
 ```
+[DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)  
+[DiscordEmoji](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordemoji)
+[DiscordMessage](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordmessage)
+
 
 ## DiscordEmoji
 ```typescript
@@ -48,7 +52,7 @@ API definitions for various objects used in the module.
  username: string | null;
  avatar: string | null;
  defaultAvatarURL: string | null;
- type: UserType;
+ type: 'bot' | 'user';
  createdAt: string;
  locale: string | null;
 }
@@ -60,7 +64,7 @@ API definitions for various objects used in the module.
   title?: string;
   description?: string;
   url?: string;
-  type: EmbedType;
+  type:  'rich' | 'image' | 'video' | 'gifv' | 'article' | 'link';
   color?: ColorResolvable;
   timestamp?: number;
   footer?: {
@@ -77,12 +81,24 @@ API definitions for various objects used in the module.
     url?: string;
     iconUrl?: string;
   };
-
-  attachments?: NodeFlowAttachment[];
-  field?: RichEmbedField;
-  fields?: RichEmbedField[];
+ attachments?: {
+    name: string;
+    attachment: string | Buffer | Stream;
+  }[];
+ field?: {
+    name: string;
+    value: string;
+    inline?: boolean;
+  };
+ fields?: {
+    name: string;
+    value: string;
+    inline?: boolean;
+  }[];
 }
 ```
+[ColorResolvable (External link)](https://discord.js.org/#/docs/main/stable/typedef/ColorResolvable)
+
 
 ## DiscordBaseChannel
 ```typescript
