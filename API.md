@@ -31,7 +31,7 @@ API definitions for various objects used in the module.
 }
 ```
 [DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)  
-[DiscordEmoji](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordemoji)
+[DiscordEmoji](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordemoji)  
 [DiscordMessage](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordmessage)
 
 
