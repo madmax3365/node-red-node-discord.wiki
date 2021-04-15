@@ -1,5 +1,6 @@
-Is a node with no inputs and one output allowing you to receive notifications of incoming messages.
-It triggers whenever a message was received on Discord.
+A node with no inputs, and one output.  
+Allows receiving notifications of incoming messages (reactions).  
+It triggers whenever a message or reaction was received on Discord.  
 
 ## Node configuration
 
