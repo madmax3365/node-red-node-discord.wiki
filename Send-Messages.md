@@ -15,11 +15,13 @@ Sends a message to the specified channel.
   channel?: string | string[]; // Same as Text Channels conf. option.
   msg?: string; // Simple string message
   embed?: RichEmbedArgs; // Rich text embed message
-  attachments?: NodeFlowAttachment[]; // Attachments to send with message
+  attachments?: {
+    name: string;
+    attachment: string | Buffer | Stream;
+  };[]; // Attachments to send with message
 }
 ```
-[RichEmbedArgs definition]()  
-[NodeFlowAttachment definition]()
+[RichEmbedArgs definition](https://github.com/madmax3365/node-red-node-discord/wiki/API#richembedargs)  
 
 
 ## Mentions
