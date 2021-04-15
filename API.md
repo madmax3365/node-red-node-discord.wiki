@@ -14,6 +14,8 @@ API definitions for various objects used in the module.
  raw?: string;
 }
 ```
+[DiscordUser](https://github.com/madmax3365/node-red-node-discord/wiki/API#discorduser)
+
 
 ## DiscordReaction
 ```typescript        
@@ -76,6 +78,15 @@ API definitions for various objects used in the module.
   attachments?: NodeFlowAttachment[];
   field?: RichEmbedField;
   fields?: RichEmbedField[];
+}
+```
+
+## DiscordBaseChannel
+```typescript
+{
+ id: string;
+ type: string;
+ createdAt: string;
 }
 ```
 
