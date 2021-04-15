@@ -21,7 +21,7 @@ It triggers whenever a message or reaction was received on Discord.
   type: 'message';
 }
 ```
-[DiscordMessage definition]()
+[DiscordMessage definition](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordmessage)
 
 **For reactions**
 ```typescript
@@ -30,6 +30,6 @@ It triggers whenever a message or reaction was received on Discord.
   type: 'reaction';
 }
 ```
-[DiscordReaction definition]()
+[DiscordReaction definition](https://github.com/madmax3365/node-red-node-discord/wiki/API#discordreaction)
 
 
