@@ -5,7 +5,7 @@ It triggers whenever a message or reaction was received on Discord.
 ## Node configuration
 
 * **Name** - input node's name.
-* **Token** - select bot token created via [Token node]().
+* **Token** - select bot token created via [Token node](https://github.com/madmax3365/node-red-node-discord/wiki/Token-node).
 * **Disable DM** - prevent the bot from listening to direct messages.
 * **Disable News channels** - do not listen to `news` channels.
 * **Restrict to following channels** - input channel ids to listen to. The valid list format is `id, id, id`. Example - `24545154, 45488454,6578984`
