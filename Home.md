@@ -10,4 +10,4 @@
 
 [API](https://github.com/madmax3365/node-red-node-discord/wiki/API)
 
-[Examples]()
+[Examples](https://github.com/madmax3365/node-red-node-discord/wiki/Examples)
