@@ -1,5 +1,4 @@
-## Module usage examples
-
+## Get Messages node
 
 ### Get messages and reactions from discord
 ```json
@@ -15,6 +14,7 @@
 ```json
 [{"id":"9de3fb00.1bb448","type":"discord-get-messages","z":"ade436d0.2dc268","name":"","token":"52e51e2e.e4cb1","dm":true,"news":false,"channels":"637030062155235334, 641906450029084672, 648891720259338281","mentions":false,"reactions":false,"x":150,"y":100,"wires":[["7706d04b.12189"]]},{"id":"7706d04b.12189","type":"debug","z":"ade436d0.2dc268","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"true","targetType":"full","statusVal":"","statusType":"auto","x":420,"y":100,"wires":[]},{"id":"52e51e2e.e4cb1","type":"discord-token","name":"receiver"}]
 ```
+## Send Messages node
 
 ### Send a simple message to a defined channel
 ```json
