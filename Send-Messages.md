@@ -4,7 +4,7 @@ Sends a message to the specified channel.
 ## Node configuration
 
 * **Name** - input node's name.
-* **Token** - select bot token created via [Token node]().
+* **Token** - select bot token created via [Token node](https://github.com/madmax3365/node-red-node-discord/wiki/Token-node).
 * **Direct message** - comma-separated user IDs (or a single ID) to send a direct message.
 * **Text channels** - comma-separated channel IDs (or a single ID) to send message to.
 
