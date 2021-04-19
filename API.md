@@ -50,6 +50,7 @@ API definitions for various objects used in the module.
 {
  id: string;
  username: string | null;
+ tag: string | null;
  avatar: string | null;
  defaultAvatarURL: string | null;
  type: 'bot' | 'user';
@@ -105,6 +106,7 @@ API definitions for various objects used in the module.
 {
  id: string;
  type: string;
+ name: string | null; // null for DM
  createdAt: string;
 }
 ```
